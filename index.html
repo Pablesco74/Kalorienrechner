@@ -81,40 +81,6 @@
       padding: 64px 24px 20px;
     }
 
-    .bip-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      border: 1px solid var(--border-color);
-      border-radius: 100px;
-      padding: 6px 14px;
-      font-size: 12px;
-      font-weight: 400;
-      color: var(--text-muted);
-      margin-bottom: 28px;
-      animation: fadeDown .5s ease both;
-    }
-
-    .bip-dot {
-      width: 6px; height: 6px;
-      border-radius: 50%;
-      background: var(--accent-primary);
-      flex-shrink: 0;
-      animation: pulse 2s ease-in-out infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50%       { opacity: .4; transform: scale(.75); }
-    }
-
-    .bip-pill a {
-      color: var(--accent-primary);
-      text-decoration: none;
-      font-weight: 500;
-    }
-    .bip-pill a:hover { text-decoration: underline; }
-
     h1 {
       font-size: clamp(1.75rem, 4.5vw, 2.75rem);
       font-weight: 700;
@@ -285,44 +251,6 @@
       margin-top: 5px;
     }
 
-    /* ── BIP STRIP ── */
-    .bip-strip {
-      border-top: 1px solid var(--border-color);
-      background: var(--bg-card);
-      padding: 1.75rem 2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .bip-text {
-      font-size: 0.875rem;
-      color: var(--text-muted);
-      line-height: 1.6;
-      max-width: 560px;
-    }
-
-    .bip-text strong {
-      color: var(--text-primary);
-      font-weight: 600;
-    }
-
-    .bip-link {
-      background: var(--accent-primary);
-      color: #fff;
-      padding: 0.625rem 1.25rem;
-      border-radius: 12px;
-      font-size: 0.875rem;
-      font-weight: 600;
-      text-decoration: none;
-      white-space: nowrap;
-      transition: opacity .2s;
-      flex-shrink: 0;
-    }
-    .bip-link:hover { opacity: .85; }
-
     /* ── FOOTER ── */
     .site-footer {
       margin-top: auto;
@@ -357,10 +285,6 @@
       from { opacity: 0; transform: translateY(16px); }
       to   { opacity: 1; transform: translateY(0); }
     }
-    @keyframes fadeDown {
-      from { opacity: 0; transform: translateY(-8px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
 
     /* ── RESPONSIVE ── */
     @media (max-width: 768px) {
@@ -368,7 +292,6 @@
       .logo-container { height: 34px; }
       .hero { padding: 48px 20px 16px; }
       .products { padding: 28px 1.25rem 48px; gap: 1rem; }
-      .bip-strip { padding: 1.5rem 1.25rem; }
       .site-footer { padding: 1.25rem; flex-direction: column; align-items: flex-start; }
     }
 
@@ -399,12 +322,6 @@
 <!-- HERO -->
 <main>
   <section class="hero">
-    <div class="bip-pill">
-      <span class="bip-dot"></span>
-      Wir bauen öffentlich &nbsp;·&nbsp;
-      <a href="https://www.instagram.com/kalora.de/" target="_blank" rel="noopener">Folge dem Weg →</a>
-    </div>
-
     <h1>Smarte Tools für<br>bessere Ernährung.</h1>
 
     <p class="hero-sub">
@@ -457,16 +374,6 @@
   </section>
 </main>
 
-<!-- BIP STRIP -->
-<div class="bip-strip">
-  <p class="bip-text">
-    <strong>Kalora ist auf Instagram.</strong> Info-Videos, Updates und vieles mehr.
-  </p>
-  <a href="https://www.instagram.com/kalora.de/" target="_blank" rel="noopener" class="bip-link">
-    @kalora.de folgen →
-  </a>
-</div>
-
 <!-- FOOTER -->
 <footer class="site-footer">
   <div class="footer-logo">
@@ -474,7 +381,6 @@
   </div>
   <div class="footer-links">
     <a href="legal.html">Impressum & Datenschutz</a>
-    <a href="https://www.instagram.com/kalora.de/" target="_blank" rel="noopener">Instagram</a>
   </div>
   <p class="footer-copy">© 2026 Kalora Health</p>
 </footer>
